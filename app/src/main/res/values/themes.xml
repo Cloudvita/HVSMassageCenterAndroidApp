@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sandalwood">#FFF8EEDC</color>
+    <color name="terracotta">#FF8C2F1B</color>
+    <color name="cream">#FFFFFBF3</color>
+
+    <!-- Window theme only; all UI styling lives in the Compose theme (ui/theme). -->
+    <style name="Theme.SatyaMassage" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sandalwood</item>
+        <item name="android:colorPrimary">@color/terracotta</item>
+    </style>
+</resources>
